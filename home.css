@@ -1,0 +1,177 @@
+/* home.css */
+body {
+  font-family: Arial, sans-serif;
+  background-image: url('https://static.vecteezy.com/system/resources/thumbnails/056/016/682/small_2x/striking-black-and-yellow-backgrounds-photo.jpg'); /* free image */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+  color: #ffffff;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+}
+
+nav li {
+  margin: 0 10px;
+  background-color: white;
+  font-size: larger;
+  font-style: oblique;
+}
+  
+  /* Form styling */
+  #contact-form {
+  background-color: rgba(255, 255, 255, 0.9);
+  margin: 30px auto;
+  width: 70%;
+  padding: 20px;
+  border-radius: 10px;
+  }
+  
+  
+  form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: rgb(255, 2, 204);
+  font-size: larger;
+  }
+  
+  
+  form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color:rgb(98, 83, 63);
+  }
+
+  .h3cont{
+    color: green;
+    font-size: xx-large;
+  }
+  
+  
+  button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+  }
+  
+  
+  button:hover {
+  background-color: #0056b3;
+  }
+  
+  
+  /* Footer styling */
+  footer {
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 15px 0;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+footer .social-icons {
+  margin-top: 10px;
+}
+
+footer .social-icons a {
+  display: inline-block;
+  width: 35px;
+  height: 35px;
+  line-height: 35px;
+  margin: 0 6px;
+  border-radius: 50%;
+  background-color: white;
+  color: black;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  transition: 0.3s;
+}
+
+/* Individual colors */
+footer .social-icons a.facebook { background-color: #3b5998; color: white; }
+footer .social-icons a.twitter  { background-color: #000000; color: white; }
+footer .social-icons a.instagram{ background-color: #e4405f; color: white; }
+footer .social-icons a.linkedin { background-color: #0077b5; color: white; }
+
+footer .social-icons a:hover {
+  opacity: 0.8;
+  transform: scale(1.1);
+}
+  
+  
+  /* Example of element, id, and class selectors */
+  h1 {
+  font-size: 2.5em;
+  }
+  
+  
+  #lists {
+  border-top: 2px solid #444;
+  margin-top: 20px;
+  }
+  
+  
+  .content section {
+  margin-bottom: 20px;
+  }
+
+  .about-section {
+    background-color: rgba(255, 255, 255, 0.85);
+    margin: 40px auto;
+    width: 80%;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.about-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.about-image {
+    width: 45%;
+    border-radius: 10px;
+}
+
+.about-text {
+    width: 50%;
+}
+
+.about-text h2 {
+    color: #007bff;
+}
+
+.about-text p{
+  color: #444;
+  font-size: large;
+}
+
+.about-text h3{
+  color: rgb(245, 0, 245);
+}
+.about-text ul {
+    list-style: square;
+    margin-left: 20px;
+    color: rgb(2, 56, 2);
+    font-size: large;
+}
